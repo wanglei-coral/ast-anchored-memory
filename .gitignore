@@ -1,0 +1,22 @@
+# Secrets & local environment
+.env
+.venv/
+venv/
+
+# Downloaded third-party datasets & cached repositories
+datasets/raw/
+datasets/chains/
+.repos/
+
+# Runtime sandboxes & generated outputs
+.runtime_*/
+results/
+
+# Python & pytest caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+pytest-of-*/
+*.egg-info/
+dist/
+build/
